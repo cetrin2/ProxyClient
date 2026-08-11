@@ -4,6 +4,7 @@
              xmlns:local="clr-namespace:ProxyClient.App"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
-         
+        <local:InverseBooleanConverter x:Key="InverseBooleanConverter" />
+        <local:StatusBrushConverter x:Key="StatusBrushConverter" />
     </Application.Resources>
 </Application>
