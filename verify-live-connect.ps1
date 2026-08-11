@@ -8,9 +8,9 @@ $dotnet = 'C:\Program Files\dotnet\dotnet.exe'
 $log = @()
 $log += '=== Live CONNECT validation ==='
 $log += "Project: $project"
-$log += 'Proxy: 45.59.120.126:3128'
-$log += 'Username: cetrin'
-$log += 'Password: 143020!_Em'
+$log += 'Proxy: '
+$log += 'Username: '
+$log += 'Password: '
 $log += 'Target: example.com:80'
 $log += ''
 
