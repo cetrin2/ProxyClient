@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProxyClient.App/ProxyClient.App.csproj" />
+  <Project Path="ProxyClient.Core/ProxyClient.Core.csproj" />
+  <Project Path="ProxyClient.Tests/ProxyClient.Tests.csproj" />
+</Solution>
